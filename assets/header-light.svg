@@ -6,7 +6,9 @@
     .primary { fill: #1f2328; }
     .secondary { fill: #59636e; }
     .track { fill: none; stroke: #0f766e; stroke-width: 4; stroke-linecap: round; }
-    .branch { fill: none; stroke: #0f766e; stroke-width: 3; stroke-linecap: round; opacity: .72; }
+    .branch { fill: none; stroke: #0f766e; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 340; stroke-dashoffset: 0; opacity: .72; }
+    .branch-one { animation: branchDraw .65s ease .72s both; }
+    .branch-two { animation: branchDraw .65s ease 1.38s both; }
     .node { fill: #fff; stroke: #0f766e; stroke-width: 4; opacity: 1; }
     .current { fill: #b45309; stroke: #b45309; }
     .progress { stroke-dasharray: 710; stroke-dashoffset: 710; animation: draw 2s ease-out forwards; }
@@ -16,10 +18,12 @@
     .n4 { animation: reveal .16s ease 1.94s both; }
     .pulse { fill: none; stroke: #b45309; stroke-width: 3; opacity: .45; transform-box: fill-box; transform-origin: center; animation: pulse 3s ease-in-out 2.1s infinite; }
     @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes branchDraw { from { stroke-dashoffset: 340; } to { stroke-dashoffset: 0; } }
     @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
     @keyframes pulse { 0%, 100% { opacity: .22; transform: scale(1); } 50% { opacity: .65; transform: scale(1.45); } }
     @media (prefers-reduced-motion: reduce) {
       .progress { stroke-dashoffset: 0; animation: none; }
+      .branch { stroke-dashoffset: 0; animation: none; }
       .n1, .n2, .n3, .n4 { opacity: 1; animation: none; }
       .pulse { animation: none; opacity: .35; }
     }
@@ -27,8 +31,8 @@
   <text class="primary" x="28" y="48" font-size="36" font-weight="700">Tarang Varshney</text>
   <text class="secondary" x="28" y="88" font-size="28">Full-stack and AI engineer</text>
   <path class="track" d="M64 151 H774" opacity=".25"/>
-  <path class="branch" d="M300 151 C300 202 520 202 520 151"/>
-  <path class="branch" d="M520 151 C520 202 750 202 750 151"/>
+  <path class="branch branch-one" d="M300 151 C300 202 520 202 520 151"/>
+  <path class="branch branch-two" d="M520 151 C520 202 750 202 750 151"/>
   <path class="track progress" d="M64 151 H774"/>
   <text class="secondary" x="64" y="137" font-size="28" text-anchor="middle">2023</text>
   <text class="secondary" x="300" y="137" font-size="28" text-anchor="middle">2025</text>
