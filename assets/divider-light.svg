@@ -1,0 +1,17 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 18" role="img" aria-label="Animated teal to blue section divider">
+  <defs>
+    <linearGradient id="flow" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#0f766e"/>
+      <stop offset=".55" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .base { stroke: #d7dee7; stroke-width: 2; }
+    .runner { stroke: url(#flow); stroke-width: 4; stroke-linecap: round; stroke-dasharray: 48 792; stroke-dashoffset: 0; opacity: .85; animation: sweep 8s ease-in-out infinite; }
+    @keyframes sweep { 0% { stroke-dashoffset: 0; opacity: 0; } 8% { opacity: .9; } 60% { stroke-dashoffset: -840; opacity: .9; } 70%, 100% { stroke-dashoffset: -840; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .runner { animation: none; stroke-dashoffset: 0; opacity: .45; } }
+  </style>
+  <path class="base" d="M0 9 H840"/>
+  <path class="runner" d="M0 9 H840"/>
+</svg>

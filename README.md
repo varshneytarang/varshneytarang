@@ -7,7 +7,7 @@
 
 I am a full-stack and AI engineer and final-year B.Tech CSE student at IIIT Naya Raipur, graduating May 2027.
 
-I am looking for full-time software and AI engineering roles.
+<kbd>OPEN TO FULL-TIME ROLES</kbd>
 
 I interned at Samsung R&D PRISM, co-authored two research papers, and built an alumni portal used by 100+ people.
 
@@ -18,15 +18,21 @@ I interned at Samsung R&D PRISM, co-authored two research papers, and built an a
 <table>
   <tbody>
     <tr>
-      <td align="center"><strong>96.93%</strong><br>Detection accuracy</td>
-      <td align="center"><strong>0.073 s</strong><br>Inference time</td>
+      <td align="center"><code>96.93%</code><br><strong>Detection accuracy</strong></td>
+      <td align="center"><code>0.073 s</code><br><strong>Inference time</strong></td>
     </tr>
     <tr>
-      <td align="center"><strong>100+</strong><br>Alumni portal users</td>
-      <td align="center"><strong>9.0/10</strong><br>CGPA · Top 5 in CSE</td>
+      <td align="center"><code>100+</code><br><strong>Alumni portal users</strong></td>
+      <td align="center"><code>9.0/10</code><br><strong>CGPA · Top 5 in CSE</strong></td>
     </tr>
   </tbody>
 </table>
+
+<picture>
+  <source srcset="assets/divider-dark.svg" media="(prefers-color-scheme: dark)">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
+
 ## Now
 
 **Social Media Reel Bot · Now** — I built a multi-client workflow to draft, approve, and publish Instagram Reels. LLM-written JSON edit plans feed deterministic Remotion and FFmpeg rendering. [Repository](https://github.com/varshneytarang/Social-media-agent)
@@ -35,11 +41,14 @@ I interned at Samsung R&D PRISM, co-authored two research papers, and built an a
 
 **Final semester · 2027** — I am completing my B.Tech CSE at IIIT Naya Raipur.
 
----
+<picture>
+  <source srcset="assets/divider-dark.svg" media="(prefers-color-scheme: dark)">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 ## 2026
 
-**Samsung R&D PRISM Intern · Sep 2025–May 2026** — I designed a dual-head SegFormer network for image defect detection and enhancement. It reached 96.93% accuracy against an 88% target at 0.073-second inference.
+**Samsung R&D PRISM Intern · Sep 2025–May 2026** — I designed and trained a dual-head SegFormer network for image defect detection and enhancement. It reached 96.93% detection accuracy against an 88% target at 0.073-second inference.
 
 **City Governance Multi-Agent System · Jan–Mar 2026 · Team project** — I built the LangGraph coordinator and React/Three.js frontend. The project routes work across seven agents and 18 FastAPI endpoints, reports 90% fewer coordination delays, and includes 80+ tests over 40+ PostgreSQL tables. [Repository](https://github.com/varshneytarang/City-Governance-System)
 
@@ -51,11 +60,14 @@ I interned at Samsung R&D PRISM, co-authored two research papers, and built an a
   The React and Three.js interface presents results and agent activity.
 </details>
 
-**AdaptSRNet · LION20 2026** — I co-authored a steganalysis model combining adaptive filters with attention, accepted for oral presentation in Milan. The Springer LNCS proceedings are forthcoming. [Conference paper list](https://lion20.org/papers/)
+**AdaptSRNet · LION20 2026** — I co-authored a steganalysis model combining adaptive filters with attention, accepted for oral presentation in Milan. Springer LNCS proceedings are forthcoming. [Conference paper list](https://lion20.org/papers/)
 
 **TreadSmart · ICISS 2026** — I co-authored tyre-performance research using a digital twin and machine learning, published in Springer LNNS.
 
----
+<picture>
+  <source srcset="assets/divider-dark.svg" media="(prefers-color-scheme: dark)">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 ## 2025
 
@@ -73,15 +85,21 @@ I interned at Samsung R&D PRISM, co-authored two research papers, and built an a
 
 **Site Chat · 2025** — I built a Chrome extension for grounded webpage Q&A with Flask, FAISS retrieval, and per-tab memory. [Repository](https://github.com/varshneytarang/customWebsiteChatbot-site-chat)
 
----
+<picture>
+  <source srcset="assets/divider-dark.svg" media="(prefers-color-scheme: dark)">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
-## Where it started (2023)
+## Where it started · 2023
 
 **IIIT Naya Raipur · Aug 2023** — I joined the B.Tech CSE program. My CGPA is 9.0/10, placing me in the top five of my batch.
 
 **Competitive programming** — CodeChef 3-star (max 1757), Codeforces Specialist (max 1440), and LeetCode practice.
 
----
+<picture>
+  <source srcset="assets/divider-dark.svg" media="(prefers-color-scheme: dark)">
+  <img src="assets/divider-light.svg" width="100%" alt="">
+</picture>
 
 ## Toolbox
 
