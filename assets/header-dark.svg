@@ -1,0 +1,44 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" role="img" aria-labelledby="title desc">
+  <title id="title">Tarang Varshney — full-stack and AI engineer</title>
+  <desc id="desc">A career timeline with milestones in 2023, 2025, 2026, and now. Internship and research branches join the main timeline.</desc>
+  <style>
+    text { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    .primary { fill: #e6edf3; }
+    .secondary { fill: #9198a1; }
+    .track { fill: none; stroke: #2dd4bf; stroke-width: 4; stroke-linecap: round; }
+    .branch { fill: none; stroke: #2dd4bf; stroke-width: 3; stroke-linecap: round; opacity: .72; }
+    .node { fill: #0d1117; stroke: #2dd4bf; stroke-width: 4; opacity: 1; }
+    .current { fill: #f2b84b; stroke: #f2b84b; }
+    .progress { stroke-dasharray: 710; stroke-dashoffset: 710; animation: draw 2s ease-out forwards; }
+    .n1 { animation: reveal .16s ease .08s both; }
+    .n2 { animation: reveal .16s ease .65s both; }
+    .n3 { animation: reveal .16s ease 1.3s both; }
+    .n4 { animation: reveal .16s ease 1.94s both; }
+    .pulse { fill: none; stroke: #f2b84b; stroke-width: 3; opacity: .45; transform-box: fill-box; transform-origin: center; animation: pulse 3s ease-in-out 2.1s infinite; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes pulse { 0%, 100% { opacity: .22; transform: scale(1); } 50% { opacity: .65; transform: scale(1.45); } }
+    @media (prefers-reduced-motion: reduce) {
+      .progress { stroke-dashoffset: 0; animation: none; }
+      .n1, .n2, .n3, .n4 { opacity: 1; animation: none; }
+      .pulse { animation: none; opacity: .35; }
+    }
+  </style>
+  <text class="primary" x="28" y="48" font-size="36" font-weight="700">Tarang Varshney</text>
+  <text class="secondary" x="28" y="88" font-size="28">Full-stack and AI engineer</text>
+  <path class="track" d="M64 151 H774" opacity=".25"/>
+  <path class="branch" d="M300 151 C300 202 520 202 520 151"/>
+  <path class="branch" d="M520 151 C520 202 750 202 750 151"/>
+  <path class="track progress" d="M64 151 H774"/>
+  <text class="secondary" x="64" y="137" font-size="28" text-anchor="middle">2023</text>
+  <text class="secondary" x="300" y="137" font-size="28" text-anchor="middle">2025</text>
+  <text class="secondary" x="520" y="137" font-size="28" text-anchor="middle">2026</text>
+  <text class="primary" x="750" y="137" font-size="28" text-anchor="middle">Now</text>
+  <circle class="node n1" cx="64" cy="151" r="8"/>
+  <circle class="node n2" cx="300" cy="151" r="8"/>
+  <circle class="node n3" cx="520" cy="151" r="8"/>
+  <circle class="pulse" cx="750" cy="151" r="14"/>
+  <circle class="node current n4" cx="750" cy="151" r="9"/>
+  <text class="secondary" x="410" y="242" font-size="28" text-anchor="middle">Internship</text>
+  <text class="secondary" x="635" y="242" font-size="28" text-anchor="middle">Research</text>
+</svg>
