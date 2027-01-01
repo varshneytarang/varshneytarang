@@ -17,6 +17,8 @@
     .n3 { animation: reveal .16s ease 1.3s both; }
     .n4 { animation: reveal .16s ease 1.94s both; }
     .pulse { fill: none; stroke: #f2b84b; stroke-width: 3; opacity: .45; transform-box: fill-box; transform-origin: center; animation: pulse 3s ease-in-out 2.1s infinite; }
+    .trace { fill: none; stroke: #f2b84b; stroke-width: 4; stroke-linecap: round; stroke-dasharray: 16 694; stroke-dashoffset: 710; opacity: 0; animation: trace 8s linear 2.3s infinite; }
+    @keyframes trace { 0% { stroke-dashoffset: 710; opacity: 0; } 5% { opacity: .9; } 45% { stroke-dashoffset: 0; opacity: .9; } 50%, 100% { stroke-dashoffset: 0; opacity: 0; } }
     @keyframes draw { to { stroke-dashoffset: 0; } }
     @keyframes branchDraw { from { stroke-dashoffset: 340; } to { stroke-dashoffset: 0; } }
     @keyframes reveal { from { opacity: 0; } to { opacity: 1; } }
@@ -24,6 +26,7 @@
     @media (prefers-reduced-motion: reduce) {
       .progress { stroke-dashoffset: 0; animation: none; }
       .branch { stroke-dashoffset: 0; animation: none; }
+      .trace { animation: none; opacity: 0; }
       .n1, .n2, .n3, .n4 { opacity: 1; animation: none; }
       .pulse { animation: none; opacity: .35; }
     }
@@ -34,6 +37,7 @@
   <path class="branch branch-one" d="M300 151 C300 202 520 202 520 151"/>
   <path class="branch branch-two" d="M520 151 C520 202 750 202 750 151"/>
   <path class="track progress" d="M64 151 H774"/>
+  <path class="trace" d="M64 151 H774"/>
   <text class="secondary" x="64" y="137" font-size="28" text-anchor="middle">2023</text>
   <text class="secondary" x="300" y="137" font-size="28" text-anchor="middle">2025</text>
   <text class="secondary" x="520" y="137" font-size="28" text-anchor="middle">2026</text>

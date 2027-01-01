@@ -13,11 +13,20 @@ I interned at Samsung R&D PRISM, co-authored two research papers, and built an a
 
 [Email](mailto:tarangvarshneya1@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tarang-varshney-dev54/) · [LeetCode](https://leetcode.com/u/03tarang/)
 
-> **At a glance**
->
-> <strong>96.93%</strong> detection accuracy · <strong>0.073 s</strong> inference · <strong>100+</strong> portal users<br>
-> <strong>9.0/10</strong> CGPA · <strong>Top 5</strong> in CSE · <strong>2</strong> research papers
+### At a glance
 
+<table>
+  <tbody>
+    <tr>
+      <td align="center"><strong>96.93%</strong><br>Detection accuracy</td>
+      <td align="center"><strong>0.073 s</strong><br>Inference time</td>
+    </tr>
+    <tr>
+      <td align="center"><strong>100+</strong><br>Alumni portal users</td>
+      <td align="center"><strong>9.0/10</strong><br>CGPA · Top 5 in CSE</td>
+    </tr>
+  </tbody>
+</table>
 ## Now
 
 **Social Media Reel Bot · Now** — I built a multi-client workflow to draft, approve, and publish Instagram Reels. LLM-written JSON edit plans feed deterministic Remotion and FFmpeg rendering. [Repository](https://github.com/varshneytarang/Social-media-agent)
